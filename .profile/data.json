@@ -1,0 +1,258 @@
+{
+ "key": "67e5bf72",
+ "stars": 0,
+ "contributions": 62,
+ "repos": 13,
+ "followers": 0,
+ "languages": [
+  [
+   "HTML",
+   222642
+  ],
+  [
+   "CSS",
+   184428
+  ],
+  [
+   "JavaScript",
+   27144
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 42,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 26,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 1
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "itdev2027",
+   "url": "https://github.com/itdev2027/itdev2027",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "register",
+   "url": "https://github.com/itdev2027/register",
+   "text": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "jayanta.is-a.dev",
+   "url": "https://github.com/itdev2027/jayanta.is-a.dev",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "thedev.id",
+   "url": "https://github.com/itdev2027/thedev.id",
+   "text": "Identity for developers on the web.",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "personal-portfolio-cloud",
+   "url": "https://github.com/itdev2027/personal-portfolio-cloud",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "jayanta.thedev.id",
+   "url": "https://github.com/itdev2027/jayanta.thedev.id",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "js.org",
+   "url": "https://github.com/itdev2027/js.org",
+   "text": "Dedicated to JavaScript and its awesome community since 2015",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "jayanta-js-org",
+   "url": "https://github.com/itdev2027/jayanta-js-org",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "jayanta.env.pm",
+   "url": "https://github.com/itdev2027/jayanta.env.pm",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "jayanta-isadev",
+   "url": "https://github.com/itdev2027/jayanta-isadev",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "rweb.site",
+   "url": "https://github.com/itdev2027/rweb.site",
+   "text": "Free `rweb.site` subdomain for personal websites, open-source projects and more.",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "itdev2027.github.io",
+   "url": "https://github.com/itdev2027/itdev2027.github.io",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "isadev.in",
+   "url": "https://github.com/itdev2027/isadev.in",
+   "text": "Free yourname.isadev.in Domain For Everyone.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}

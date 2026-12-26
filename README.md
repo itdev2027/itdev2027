@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/itdev2027/jayanta-isadev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jayanta-isadev-dark.svg"><img src="assets/project-jayanta-isadev-light.svg" width="49%" alt="jayanta-isadev"></picture></a>&nbsp;<a href="https://github.com/itdev2027/jayanta.is-a.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jayanta-is-a-dev-dark.svg"><img src="assets/project-jayanta-is-a-dev-light.svg" width="49%" alt="jayanta.is-a.dev"></picture></a>
-
-<a href="https://github.com/itdev2027/jayanta.thedev.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jayanta-thedev-id-dark.svg"><img src="assets/project-jayanta-thedev-id-light.svg" width="49%" alt="jayanta.thedev.id"></picture></a>&nbsp;<a href="https://github.com/itdev2027/personal-portfolio-cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-personal-portfolio-cloud-dark.svg"><img src="assets/project-personal-portfolio-cloud-light.svg" width="49%" alt="personal-portfolio-cloud"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
